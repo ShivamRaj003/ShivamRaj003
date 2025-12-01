@@ -22,7 +22,7 @@
 ### 🤝 Connect with Me:
 
 <p align="left">
-  <a href="[SHIVAM'S LINKEDIN URL]" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="shivam-raj-linkedin" /></a>
+  <a href="https://www.linkedin.com/in/shivam-raj-a00514285/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="shivam-raj-linkedin" /></a>
   <a href="https://github.com/shivamraj30032003" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="shivamraj30032003-github" /></a>
   </p>
 
@@ -58,7 +58,6 @@
   <b>DevOps/Other</b><br/>
   <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"></a>
   <a href="#"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
 </p>
 ---
 
